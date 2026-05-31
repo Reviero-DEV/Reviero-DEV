@@ -1,16 +1,16 @@
 <h1 align="center">Olá, eu sou Neto Reviero 👋</h1>
 
 <p align="center">
-  <strong>Desenvolvedor Front-End em formação</strong>
+  <strong>Desenvolvedor Front-End</strong>
 </p>
 
 <p align="center">
-  Focado em construir interfaces modernas, responsivas e interativas com React, JavaScript e CSS.
+  Construindo interfaces modernas, responsivas e experiências web interativas com React, TypeScript e Tailwind CSS.
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/neto-reviero">LinkedIn</a> •
-  <a href="https://neto-reviero.vercel.app">Portfólio</a> •
+  <a href="https://netoreviero.vercel.app">Portfólio</a> •
   <a href="mailto:netoreviero@gmail.com">E-mail</a>
 </p>
 
@@ -18,31 +18,46 @@
 
 ## 🚀 Sobre mim
 
-Desenvolvedor Front-End em formação, focado na criação de interfaces modernas, responsivas e interativas para web.
+Sou desenvolvedor Front-End focado na criação de interfaces modernas, responsivas e intuitivas.
 
-Atualmente, venho evoluindo meus estudos com projetos práticos em **React**, **JavaScript**, **CSS** e experiências visuais com **Three.js / React Three Fiber**.
+Atualmente desenvolvo projetos utilizando **React**, **TypeScript** e **Tailwind CSS**, sempre buscando escrever código limpo, componentizado e escalável.
+
+Também venho explorando experiências visuais avançadas para web com **Three.js** e **React Three Fiber**, unindo desenvolvimento e design para criar aplicações mais envolventes.
 
 ---
 
-## 🛠 Tecnologias e Ferramentas
+## 🛠️ Tecnologias
 
 ### Front-End
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 ### Ferramentas
+
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### Diferenciais
+### Em evolução
+
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
 
 ---
 
-## 🧠 Projeto em destaque
+## 🚀 O que desenvolvo
+
+- Interfaces modernas e responsivas
+- Componentes reutilizáveis com React
+- Aplicações tipadas com TypeScript
+- Estilização com Tailwind CSS
+- Projetos organizados com Git e GitHub
+- Experiências web com foco em performance e usabilidade
+---
+
+## 🖥️ Projeto em destaque
 
 ### 🖥️ Portfólio 3D Interativo
 
@@ -66,25 +81,25 @@ Projeto de portfólio com ambiente 3D, elementos interativos e interface inspira
 
 ---
 
-## 🎯 Objetivo profissional
+## 🎯 Objetivo
 
-Busco minha primeira oportunidade como desenvolvedor Front-End para aplicar na prática meus conhecimentos e evoluir em ambiente profissional.
+Busco minha primeira oportunidade como Desenvolvedor Front-End para aplicar meus conhecimentos em projetos reais, colaborar com equipes de desenvolvimento e continuar evoluindo tecnicamente.
 
 ---
 
-## 📌 Em evolução
+## 📚 Atualmente estudando
 
-Atualmente,  venho fortalecendo principalmente:
-
-- React
-- Componentização
-- Manipulação de estado
-- Responsividade
-- Boas práticas de UI
-- Experiências interativas para web
+- React avançado
+- TypeScript
+- Gerenciamento de estado
+- Performance de aplicações React
+- Three.js e React Three Fiber
+- Arquitetura Front-End
 
 ---
 
 <p align="center">
-  Construindo consistencia atraves de pratica, projetos e evolucao real.
+  <strong>
+    Transformando estudo em experiência através de projetos reais.
+  </strong>
 </p>
